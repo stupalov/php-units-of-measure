@@ -1,3 +1,6 @@
+## Unreleased
+- Added lfm, LFM and linear feet per minute aliases for velocity unit ft/min
+
 ## v2.2.3 (November 17th, 2026)
 - Drop support of php < 7.4, require phpunit ^9.6
 - Added support for php 8.3, 8.4 and 8.5
