@@ -23,6 +23,14 @@ class VelocityTest extends AbstractPhysicalQuantityTestCase
         'ft/s',
         'feet/sec',
         'feet per second',
+        'ft/min',
+        'fpm',
+        'FPM',
+        'lfm',
+        'LFM',
+        'feet/min',
+        'feet per minute',
+        'linear feet per minute',
         'mph',
         'miles/hour',
         'miles per hour',
@@ -45,6 +53,13 @@ class VelocityTest extends AbstractPhysicalQuantityTestCase
     {
         $speed = new Velocity(2, 'm/s');
         $this->assertEquals(6.561679790026246, $speed->toUnit('ft/s'));
+    }
+
+    public function testLinearFeetPerMinute(): void
+    {
+        $speed = new Velocity(100, 'lfm');
+        $this->assertEqualsWithDelta(0.508, $speed->toUnit('m/s'), 0.000001);
+        $this->assertEqualsWithDelta(100, $speed->toUnit('ft/min'), 0.000001);
     }
 
     public function testToKmPerHour(): void

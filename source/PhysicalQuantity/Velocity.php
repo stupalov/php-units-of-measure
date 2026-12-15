@@ -95,8 +95,11 @@ class Velocity extends AbstractPhysicalQuantity
         $newUnit = UnitOfMeasure::linearUnitFactory('ft/min', 0.3048 / 60);
         $newUnit->addAlias('fpm');
         $newUnit->addAlias('FPM');
+        $newUnit->addAlias('lfm');
+        $newUnit->addAlias('LFM');
         $newUnit->addAlias('feet/min');
         $newUnit->addAlias('feet per minute');
+        $newUnit->addAlias('linear feet per minute');
         static::addUnit($newUnit);
 
         // miles per second
