@@ -16,6 +16,7 @@ class VolumeFlow extends AbstractPhysicalQuantity
         // Cubic meter per second
         $cubicmeterpersecond = UnitOfMeasure::nativeUnitFactory('m^3/s');
         $cubicmeterpersecond->addAlias('m³/s');
+        $cubicmeterpersecond->addAlias('m3/s');
         $cubicmeterpersecond->addAlias('cubic meter per second');
         $cubicmeterpersecond->addAlias('cubic meters per second');
         $cubicmeterpersecond->addAlias('cubic metre per second');
@@ -28,6 +29,7 @@ class VolumeFlow extends AbstractPhysicalQuantity
             '%pm^3/s',
             [
                 '%pm³/s',
+                '%pm3/s',
                 'cubic %Pmeter per second',
                 'cubic %Pmeters per second',
                 'cubic %Pmetre per second',
@@ -39,6 +41,7 @@ class VolumeFlow extends AbstractPhysicalQuantity
         // Cubic meter per minute
         $newUnit = UnitOfMeasure::linearUnitFactory('m^3/min', 1 / 60);
         $newUnit->addAlias('m³/min');
+        $newUnit->addAlias('m3/min');
         $newUnit->addAlias('cmm');
         $newUnit->addAlias('CMM');
         $newUnit->addAlias('cubic meter per minute');
@@ -48,6 +51,7 @@ class VolumeFlow extends AbstractPhysicalQuantity
         // Cubic meter per hour
         $newUnit = UnitOfMeasure::linearUnitFactory('m^3/h', 1 / 3600);
         $newUnit->addAlias('m³/h');
+        $newUnit->addAlias('m3/h');
         $newUnit->addAlias('cmh');
         $newUnit->addAlias('CMH');
         $newUnit->addAlias('cubic meter per hour');
@@ -103,6 +107,7 @@ class VolumeFlow extends AbstractPhysicalQuantity
         $newUnit->addAlias('cfs');
         $newUnit->addAlias('CFS');
         $newUnit->addAlias('ft³/s');
+        $newUnit->addAlias('ft3/s');
         $newUnit->addAlias('cubic foot per second');
         $newUnit->addAlias('cubic feet per second');
         static::addUnit($newUnit);
@@ -112,6 +117,7 @@ class VolumeFlow extends AbstractPhysicalQuantity
         $newUnit->addAlias('cfm');
         $newUnit->addAlias('CFM');
         $newUnit->addAlias('ft³/min');
+        $newUnit->addAlias('ft3/min');
         $newUnit->addAlias('cubic foot per minute');
         $newUnit->addAlias('cubic feet per minute');
         static::addUnit($newUnit);
@@ -121,6 +127,7 @@ class VolumeFlow extends AbstractPhysicalQuantity
         $newUnit->addAlias('cfh');
         $newUnit->addAlias('CFH');
         $newUnit->addAlias('ft³/h');
+        $newUnit->addAlias('ft3/h');
         $newUnit->addAlias('cubic foot per hour');
         $newUnit->addAlias('cubic feet per hour');
         static::addUnit($newUnit);

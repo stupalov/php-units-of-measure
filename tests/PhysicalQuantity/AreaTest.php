@@ -214,4 +214,18 @@ class AreaTest extends AbstractPhysicalQuantityTestCase
         $area = new Area(100, 'm^2');
         $this->assertEquals(1e8, $area->toUnit('mm^2'));
     }
+
+    public function testDigitPowerAliases(): void
+    {
+        $area = new Area(1, 'm2');
+        $this->assertEquals(1, $area->toUnit('m^2'));
+        $this->assertEqualsWithDelta(100, $area->toUnit('dm2'), 0.000001);
+        $this->assertEquals(1e6, $area->toUnit('mm2'));
+        $this->assertEquals(1e6, $area->toUnit('mm^2'));
+
+        $this->assertEqualsWithDelta(9.290304e-2, (new Area(1, 'ft2'))->toUnit('m^2'), 0.000001);
+        $this->assertEqualsWithDelta(6.4516e-4, (new Area(1, 'in2'))->toUnit('m^2'), 0.000001);
+        $this->assertEqualsWithDelta(2.589988e6, (new Area(1, 'mi2'))->toUnit('m^2'), 0.000001);
+        $this->assertEqualsWithDelta(8.361274e-1, (new Area(1, 'yd2'))->toUnit('m^2'), 0.000001);
+    }
 }

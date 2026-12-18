@@ -16,6 +16,7 @@ class Area extends AbstractPhysicalQuantity
         // Meters squared
         $metersquared = UnitOfMeasure::nativeUnitFactory('m^2');
         $metersquared->addAlias('m²');
+        $metersquared->addAlias('m2');
         $metersquared->addAlias('meter squared');
         $metersquared->addAlias('square meter');
         $metersquared->addAlias('square meters');
@@ -30,6 +31,7 @@ class Area extends AbstractPhysicalQuantity
             '%pm^2',
             [
                 '%pm²',
+                '%pm2',
                 '%Pmeter squared',
                 'square %Pmeter',
                 'square %Pmeters',
@@ -43,6 +45,7 @@ class Area extends AbstractPhysicalQuantity
         // Foot squared
         $newUnit = UnitOfMeasure::linearUnitFactory('ft^2', 9.290304e-2);
         $newUnit->addAlias('ft²');
+        $newUnit->addAlias('ft2');
         $newUnit->addAlias('foot squared');
         $newUnit->addAlias('square foot');
         $newUnit->addAlias('square feet');
@@ -52,6 +55,7 @@ class Area extends AbstractPhysicalQuantity
         // Inch squared
         $newUnit = UnitOfMeasure::linearUnitFactory('in^2', 6.4516e-4);
         $newUnit->addAlias('in²');
+        $newUnit->addAlias('in2');
         $newUnit->addAlias('inch squared');
         $newUnit->addAlias('square inch');
         $newUnit->addAlias('square inches');
@@ -61,6 +65,7 @@ class Area extends AbstractPhysicalQuantity
         // Mile squared
         $newUnit = UnitOfMeasure::linearUnitFactory('mi^2', 2.589988e6);
         $newUnit->addAlias('mi²');
+        $newUnit->addAlias('mi2');
         $newUnit->addAlias('mile squared');
         $newUnit->addAlias('miles squared');
         $newUnit->addAlias('square mile');
@@ -70,6 +75,7 @@ class Area extends AbstractPhysicalQuantity
         // Yard squared
         $newUnit = UnitOfMeasure::linearUnitFactory('yd^2', 8.361274e-1);
         $newUnit->addAlias('yd²');
+        $newUnit->addAlias('yd2');
         $newUnit->addAlias('yard squared');
         $newUnit->addAlias('yards squared');
         $newUnit->addAlias('square yard');

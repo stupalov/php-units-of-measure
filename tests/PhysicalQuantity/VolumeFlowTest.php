@@ -401,4 +401,19 @@ class VolumeFlowTest extends AbstractPhysicalQuantityTestCase
         $area = new VolumeFlow(100, 'm^3/s');
         $this->assertEqualsWithDelta(211888.000328, $area->toUnit('CFM'), 0.000001);
     }
+
+    public function testDigitPowerAliases(): void
+    {
+        $value = new VolumeFlow(1, 'm3/s');
+        $this->assertEquals(1, $value->toUnit('m^3/s'));
+        $this->assertEqualsWithDelta(1000, $value->toUnit('dm3/s'), 0.000001);
+        $this->assertEqualsWithDelta(1000, $value->toUnit('L/s'), 0.000001);
+        $this->assertEqualsWithDelta(60, $value->toUnit('m3/min'), 0.000001);
+        $this->assertEqualsWithDelta(3600, $value->toUnit('m3/h'), 0.000001);
+
+        $cfm = new VolumeFlow(1, 'CFM');
+        $this->assertEqualsWithDelta(1, $cfm->toUnit('ft3/min'), 0.000001);
+        $this->assertEqualsWithDelta(60, $cfm->toUnit('ft3/h'), 0.000001);
+        $this->assertEqualsWithDelta(1 / 60, $cfm->toUnit('ft3/s'), 0.000001);
+    }
 }
