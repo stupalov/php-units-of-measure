@@ -1,5 +1,6 @@
 ## Unreleased
 - Added lfm, LFM and linear feet per minute aliases for velocity unit ft/min
+- Added digit power aliases (m2, m3, m/s2, ft2, ft3/min, ...) next to m^2, m^3, ² and ³ for area, volume, volume flow and acceleration units
 
 ## v2.2.3 (November 17th, 2026)
 - Drop support of php < 7.4, require phpunit ^9.6

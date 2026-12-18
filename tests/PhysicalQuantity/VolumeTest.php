@@ -157,4 +157,17 @@ class VolumeTest extends AbstractPhysicalQuantityTestCase
         $value = new Volume(1, 'imp gal');
         $this->assertEqualsWithDelta(1.20095, $value->toUnit('gal'), 0.00001);
     }
+
+    public function testDigitPowerAliases(): void
+    {
+        $value = new Volume(1, 'm3');
+        $this->assertEquals(1, $value->toUnit('m^3'));
+        $this->assertEqualsWithDelta(1000, $value->toUnit('dm3'), 0.000001);
+        $this->assertEqualsWithDelta(1000, $value->toUnit('l'), 0.000001);
+        $this->assertEqualsWithDelta(1e9, $value->toUnit('mm3'), 0.001);
+
+        $this->assertEqualsWithDelta(0.3048 ** 3, (new Volume(1, 'ft3'))->toUnit('m^3'), 0.000001);
+        $this->assertEqualsWithDelta(0.0254 ** 3, (new Volume(1, 'in3'))->toUnit('m^3'), 0.000001);
+        $this->assertEqualsWithDelta(0.9144 ** 3, (new Volume(1, 'yd3'))->toUnit('m^3'), 0.000001);
+    }
 }

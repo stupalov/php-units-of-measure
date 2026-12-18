@@ -32,4 +32,12 @@ class AccelerationTest extends AbstractPhysicalQuantityTestCase
         $value = new Acceleration(1, 'm/s^2');
         $this->assertEquals(1000, $value->toUnit('mm/s^2'));
     }
+
+    public function testDigitPowerAliases(): void
+    {
+        $value = new Acceleration(1, 'm/s2');
+        $this->assertEquals(1, $value->toUnit('m/s^2'));
+        $this->assertEquals(1000, $value->toUnit('mm/s2'));
+        $this->assertEquals(1000, $value->toUnit('mm/s^2'));
+    }
 }
