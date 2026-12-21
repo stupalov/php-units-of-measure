@@ -16,6 +16,7 @@ class Volume extends AbstractPhysicalQuantity
         // Cubic meter
         $cubicmeter = UnitOfMeasure::nativeUnitFactory('m^3');
         $cubicmeter->addAlias('m³');
+        $cubicmeter->addAlias('m3');
         $cubicmeter->addAlias('cubic meter');
         $cubicmeter->addAlias('cubic meters');
         $cubicmeter->addAlias('cubic metre');
@@ -28,6 +29,7 @@ class Volume extends AbstractPhysicalQuantity
             '%pm^3',
             [
                 '%pm³',
+                '%pm3',
                 'cubic %Pmeter',
                 'cubic %Pmeters',
                 'cubic %Pmetre',
@@ -39,6 +41,7 @@ class Volume extends AbstractPhysicalQuantity
         // Cubic foot
         $newUnit = UnitOfMeasure::linearUnitFactory('ft^3', pow(0.3048, 3));
         $newUnit->addAlias('ft³');
+        $newUnit->addAlias('ft3');
         $newUnit->addAlias('cubic foot');
         $newUnit->addAlias('cubic feet');
         static::addUnit($newUnit);
@@ -46,6 +49,7 @@ class Volume extends AbstractPhysicalQuantity
         // Cubic inch
         $newUnit = UnitOfMeasure::linearUnitFactory('in^3', pow(0.0254, 3));
         $newUnit->addAlias('in³');
+        $newUnit->addAlias('in3');
         $newUnit->addAlias('cubic inch');
         $newUnit->addAlias('cubic inches');
         static::addUnit($newUnit);
@@ -53,6 +57,7 @@ class Volume extends AbstractPhysicalQuantity
         // Cubic yard
         $newUnit = UnitOfMeasure::linearUnitFactory('yd^3', pow(0.9144, 3));
         $newUnit->addAlias('yd³');
+        $newUnit->addAlias('yd3');
         $newUnit->addAlias('cubic yard');
         $newUnit->addAlias('cubic yards');
         static::addUnit($newUnit);

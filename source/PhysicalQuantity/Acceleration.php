@@ -16,6 +16,7 @@ class Acceleration extends AbstractPhysicalQuantity
         // meters per second squared
         $meterpersecondsquared = UnitOfMeasure::nativeUnitFactory('m/s^2');
         $meterpersecondsquared->addAlias('m/s²');
+        $meterpersecondsquared->addAlias('m/s2');
         $meterpersecondsquared->addAlias('meter per second squared');
         $meterpersecondsquared->addAlias('meters per second squared');
         $meterpersecondsquared->addAlias('metre per second squared');
@@ -28,6 +29,7 @@ class Acceleration extends AbstractPhysicalQuantity
             '%pm/s^2',
             [
                 '%pm/s²',
+                '%pm/s2',
                 '%Pmeter per second squared',
                 '%Pmeters per second squared',
                 '%Pmetre per second squared',
